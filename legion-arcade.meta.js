@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         Legion: Arcade (мини-игры + Мультиплеер)
 // @namespace    https://github.com/
-// @version      0.5.3
+// @version      0.5.3.1
 // @description  Мини-игры в стиле Легиона: от сапёра до онлайн-шашек.
-// @match        https://play.multidonate.ru/c/*
+// @match        *://legiongame.gg/*
 // @noframes
 // @run-at       document-idle
 // @grant        GM_xmlhttpRequest
